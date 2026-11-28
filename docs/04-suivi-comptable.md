@@ -117,6 +117,7 @@ activités confondues sur le trimestre.
 | 19/11/2026 | « anavdlr » | Remboursement des ballerines par PayPal — avoir n° 2026-003 | **−50 €** | Achat-revente | Versé — ligne rectificative (ligne 14) |
 | 19/11/2026 | Hiflow (FREECARS SAS) | 3 convoyages du 21/10 au 06/11 — facture HIFNACIZR2026-S-3149 du 18/11/2026 (`exports/justificatifs/`) | 161,00 € | Convoyage automobile | Encaissé (ligne 15) — virement de 514 € dont 353 € de frais remboursés, hors CA |
 | — | Pop Valet | 1 convoyage le 09/11/2026 (Vynex Pichot → TEA Toulouse, Castelnau) — facture Vc1c48b40-261100001 du 16/11/2026 (`exports/justificatifs/`) | 60,00 € | Convoyage automobile | **En attente du virement** (échéance 23/11/2026) — à inscrire au jour où l'argent arrive ; URSSAF ≈ 12,78 € |
+| — | Plateforme de convoyage (à confirmer) | 1 convoyage prévu le 02/12/2026 pour Ayvens : Salles-la-Source (12) → Castelnau-d'Estrétefonds (31), 177 km, Renault Express dCi 95 ; véhicule restitué au même niveau de carburant que le départ | 123,00 € | Convoyage automobile | **Mission à venir** — à inscrire au jour du virement ; URSSAF ≈ 26,20 € ; le carburant remis pour retrouver le niveau de départ est un frais remboursé, hors CA (garder le ticket) |
 | — | Acheteur (à préciser) | Combinaison de pluie BMW Overall ProRain XL | 135 € | Achat-revente | **En attente du paiement** — contre-proposition à 135 € acceptée ; coût réel 70,94 €, URSSAF 16,74 €, marge prévue **+47,32 €** |
 
 **Retour des ballerines Massimo Dutti.** La paire fait bien du **41** (vérifié
@@ -158,6 +159,7 @@ n° 17).
 - [ ] Confirmer sur autoentrepreneur.urssaf.fr le taux des prestations et du convoyage.
 - [ ] Pop Valet, facture Vc1c48b40-261100001 (60 €, échéance 23/11) : inscrire les 60 € au livre le jour du virement.
 - [ ] Pop Valet : inscrire au livre des recettes chaque virement reçu (date du virement, montant des prestations, relevé/facture Pop Valet en justificatif). Les remboursements d'essence et de péage, versés à part, ne s'inscrivent pas.
+- [ ] Convoyage Ayvens du 02/12/2026 (123 €) : photo jauge + compteur au départ dans l'e-PV, plein pour revenir au même niveau avant l'arrivée, ticket gardé et demandé en remboursement ; inscrire les 123 € au livre le jour du virement.
 - [ ] Transférer sur le compte pro Boursorama les recettes reçues sur le compte perso (pas une nouvelle recette), puis le noter ici.
 - [ ] Hiflow (et chaque nouvelle plateforme de convoyage) : remplacer le RIB perso par le RIB du compte pro.
 - [ ] Uber : vérifier que le RIB enregistré est bien celui du compte pro.
