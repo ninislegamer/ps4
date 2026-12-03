@@ -162,4 +162,7 @@ n° 17).
 - [ ] Pop Valet : inscrire au livre des recettes chaque virement reçu (date du virement, montant des prestations, relevé/facture Pop Valet en justificatif). Les remboursements d'essence et de péage, versés à part, ne s'inscrivent pas.
 - [ ] Transférer sur le compte pro Boursorama les recettes reçues sur le compte perso (pas une nouvelle recette), puis le noter ici.
 - [ ] Hiflow (et chaque nouvelle plateforme de convoyage) : remplacer le RIB perso par le RIB du compte pro.
+  **Au 03/12/2026, le RIB n'est toujours pas changé : tous les virements Hiflow arrivent sur le compte perso**
+  (161,80 € le 23/10, 445 € le 05/11, 514 € le 19/11 = 1 120,80 €, dont 390 € de prestations ; le virement
+  de 137 € de la facture 3150 arrivera aussi sur le perso). Pop Valet, lui, verse déjà sur le compte pro.
 - [ ] Uber : vérifier que le RIB enregistré est bien celui du compte pro.
