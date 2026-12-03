@@ -60,8 +60,11 @@ chaque année par activité, avec la date limite de déclaration et l'URSSAF.
   l'origine de chaque article en cas de contrôle.
 - **Compte bancaire de réception (mis à jour le 21/11/2026)** : à terme, **tout
   l'argent reçu arrivera sur le compte professionnel Boursorama Banque**. En
-  attendant, une partie des recettes arrive encore sur le compte perso et sera
-  transférée sur le compte pro. On ne suit **pas** le compte de réception
+  attendant, une partie des recettes arrive encore sur le compte perso.
+  **Décision du 03/12/2026 : l'argent reçu sur le compte perso n'est pas
+  transféré sur le compte pro** (entreprise individuelle : c'est le même
+  patrimoine, aucune obligation de transfert). Garder les relevés du compte perso
+  comme justificatifs des recettes qui y arrivent. On ne suit **pas** le compte de réception
   recette par recette : une recette s'inscrit au livre à la date où l'argent
   arrive, quel que soit le compte. Le transfert perso → pro n'est **pas** une
   nouvelle recette : ne pas l'inscrire une deuxième fois. À noter ici le jour où
@@ -160,9 +163,9 @@ n° 17).
 - [ ] Confirmer sur autoentrepreneur.urssaf.fr le taux des prestations et du convoyage.
 - [x] Pop Valet, facture Vc1c48b40-261100001 : 60 € reçus le 24/11/2026 sur le compte pro Boursorama, inscrits au livre (ligne 16).
 - [ ] Pop Valet : inscrire au livre des recettes chaque virement reçu (date du virement, montant des prestations, relevé/facture Pop Valet en justificatif). Les remboursements d'essence et de péage, versés à part, ne s'inscrivent pas.
-- [ ] Transférer sur le compte pro Boursorama les recettes reçues sur le compte perso (pas une nouvelle recette), puis le noter ici.
 - [ ] Hiflow (et chaque nouvelle plateforme de convoyage) : remplacer le RIB perso par le RIB du compte pro.
   **Au 03/12/2026, le RIB n'est toujours pas changé : tous les virements Hiflow arrivent sur le compte perso**
   (161,80 € le 23/10, 445 € le 05/11, 514 € le 19/11 = 1 120,80 €, dont 390 € de prestations ; le virement
   de 137 € de la facture 3150 arrivera aussi sur le perso). Pop Valet, lui, verse déjà sur le compte pro.
+  Pas de transfert perso → pro (décision du 03/12/2026).
 - [ ] Uber : vérifier que le RIB enregistré est bien celui du compte pro.
