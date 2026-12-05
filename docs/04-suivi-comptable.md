@@ -38,6 +38,9 @@ chaque année par activité, avec la date limite de déclaration et l'URSSAF.
   calcule que sur la prestation. Le numéro de facture, le total du virement et la
   part de frais sont notés dans la colonne « Référence ». Garder la facture et les
   tickets de frais.
+  **Prix affiché dans l'appli Hiflow (précisé le 05/12/2026)** : c'est un montant global, frais
+  compris (transport, péages, essence). La prestation = prix affiché − frais ; seule la
+  prestation est du chiffre d'affaires. Le montant exact vient de la facture Hiflow.
 - **Frais exceptionnels Hiflow (décision du 23/10/2026)** : traités comme des frais
   de mission, hors chiffre d'affaires, au même titre que le péage et le transport
   (repas et café pendant la mission, hôtel, imprévus). Le tabac n'en fait pas
