@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<meta charset="utf-8">
+<title>Chiffre d'affaires — Maison Nsaia — 11/12/2026</title>
+<style>
+:root{
+  --papier:#FFFFFF; --encre:#1A1A1A; --trait:#E2DFDA;
+  --gris:#8A8580; --vert:#2F6F4F; --ambre:#9C6B18; --rouge:#A33A2C;
+  --serif:"Cormorant Garamond","Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Assistant","Archivo",-apple-system,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--encre);font-family:var(--sans);
+  font-size:10pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.lab{font-size:7pt;letter-spacing:.18em;text-transform:uppercase;color:var(--gris);font-weight:600}
+h1{font-family:var(--serif);font-weight:400;font-size:26pt;letter-spacing:.2em;
+  text-transform:uppercase;margin:0;line-height:1.1}
+.entete{border-bottom:1px solid var(--encre);padding-bottom:.7rem;margin-bottom:.6rem}
+.sous{display:flex;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+section{margin-bottom:1.7rem}
+h2{font-family:var(--serif);font-weight:400;font-size:15pt;letter-spacing:.05em;margin:0 0 .25rem}
+.chapeau{color:var(--gris);font-size:9pt;margin:0 0 .8rem;max-width:62ch}
+.cles{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--trait);
+  border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+.cle{background:var(--papier);padding:.8rem .8rem}
+.cle .v{font-family:var(--serif);font-size:19pt;line-height:1.15;display:block;
+  margin:.25rem 0 .1rem;font-variant-numeric:tabular-nums}
+.cle .n{font-size:8pt;color:var(--gris);display:block}
+.cle.fort .v{color:var(--vert)}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+thead th{border-top:1px solid var(--encre);border-bottom:1px solid var(--trait);
+  padding:.4rem .4rem;text-align:left;white-space:nowrap;font-size:6.8pt;
+  letter-spacing:.13em;text-transform:uppercase;color:var(--gris);font-weight:600}
+thead th.n{text-align:right}
+tbody td{padding:.38rem .4rem;border-bottom:1px solid var(--trait);font-size:9pt;vertical-align:baseline}
+td.n{text-align:right;white-space:nowrap}
+td.qui,td.dt{color:var(--gris);font-size:8.3pt;white-space:nowrap}
+td.dt{white-space:nowrap}
+td.u{color:var(--rouge)}
+td.mg{color:var(--vert);font-weight:600}
+tr.attente td{background:#FBF6EC}
+tr.attente td.art::after{content:"  en attente du paiement";font-size:7pt;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--ambre);font-weight:600}
+tr.annule td.art,tr.annule td.n{color:var(--gris)}
+tfoot td{padding:.5rem .4rem;border-top:1px solid var(--encre);font-weight:600;font-size:9.2pt}
+.compte{border-top:1px solid var(--encre);max-width:30rem;margin-top:1rem}
+.compte div{display:flex;justify-content:space-between;gap:1.5rem;padding:.38rem 0;
+  border-bottom:1px solid var(--trait);font-variant-numeric:tabular-nums;font-size:9.4pt}
+.compte div.fort{border-bottom:1px solid var(--encre);font-weight:600}
+.compte div.fort .m{font-family:var(--serif);font-size:13pt}
+.compte .neg .m{color:var(--rouge)}
+.note{font-size:8.6pt;color:var(--gris);margin:.6rem 0 0;max-width:68ch}
+.note strong{color:var(--encre)}
+ul.points{margin:0;padding:0;list-style:none;border-top:1px solid var(--encre)}
+ul.points li{padding:.45rem 0;border-bottom:1px solid var(--trait);font-size:9pt}
+.pied{margin-top:1.4rem;font-size:7.5pt;color:var(--gris);border-top:1px solid var(--trait);padding-top:.5rem}
+tr,li,.compte,.cles,.bloc{break-inside:avoid}
+h2{break-after:avoid}
+.saut{break-before:page}
+@page{size:A4;margin:14mm 15mm}
+</style>
+<body>
+
+<header class="entete"><h1>Maison&nbsp;Nsaia</h1></header>
+<div class="sous">
+  <span class="lab">Chiffre d'affaires au 11 décembre 2026</span>
+  <span class="lab">Combinaison BMW comprise · URSSAF déduite</span>
+</div>
+
+<section>
+  <div class="cles">
+    <div class="cle"><span class="lab">Ventes, CA</span><span class="v">722,00 €</span>
+      <span class="n">achat-revente, BMW comprise</span></div>
+    <div class="cle fort"><span class="lab">Ventes, net</span><span class="v">632,47 €</span>
+      <span class="n">après 89,53 € d'URSSAF (12,4 %)</span></div>
+    <div class="cle"><span class="lab">Tout, CA</span><span class="v">1 285,00 €</span>
+      <span class="n">toutes activités : ventes, Uber, convoyage</span></div>
+    <div class="cle fort"><span class="lab">Tout, net</span><span class="v">1 075,86 €</span>
+      <span class="n">toutes activités, après 209,14 € d'URSSAF</span></div>
+  </div>
+  <p class="note"><strong>La combinaison BMW n'est pas encore encaissée.</strong> Les 135 €
+  sont comptés ici comme si le paiement était arrivé. Ils n'entreront au livre des recettes
+  qu'à la date où l'argent arrive.</p>
+</section>
+
+<section>
+  <h2>Les ventes de la boutique</h2>
+  <p class="chapeau">Achat-revente : boutique, Vinted et main propre. Montants à la date
+  d'encaissement, tels qu'ils figurent au livre des recettes.</p>
+  <table>
+    <thead><tr><th>Article</th><th>Client</th><th>Encaissé le</th><th class="n">Montant</th></tr></thead>
+    <tbody>
+<tr><td class="art">T-shirt BALENCIAGA T.2</td><td class="qui">Mme Aouimeur Siham · main propre</td><td class="dt">09/08/2026</td><td class="n">155,00 €</td></tr>
+<tr><td class="art">Sac demi-lune KARL LAGERFELD JEANS</td><td class="qui">Mme Aouimeur Siham · main propre</td><td class="dt">09/08/2026</td><td class="n">70,00 €</td></tr>
+<tr><td class="art">LACOSTE sneakers P.42</td><td class="qui">Mme Aouimeur Siham · main propre</td><td class="dt">09/08/2026</td><td class="n">70,00 €</td></tr>
+<tr><td class="art">Veste en jean ARMANI EXCHANGE T.S</td><td class="qui">Mme Aouimeur Siham · main propre</td><td class="dt">09/08/2026</td><td class="n">50,00 €</td></tr>
+<tr><td class="art">HAVAIANAS Slim 35/36, 1 paire</td><td class="qui">Natalie Gulitz · Vinted</td><td class="dt">10/08/2026</td><td class="n">14,00 €</td></tr>
+<tr><td class="art">HAVAIANAS Slim 35/36, 1 paire</td><td class="qui">colline_dvl · Vinted</td><td class="dt">10/08/2026</td><td class="n">14,00 €</td></tr>
+<tr><td class="art">SALOMON X Ultra 5 Mid GTX P.44</td><td class="qui">Acheteur en Italie · Vinted</td><td class="dt">21/08/2026</td><td class="n">100,00 €</td></tr>
+<tr><td class="art">NEW BALANCE GS 1906 Alkaline Green P.38½</td><td class="qui">Calvimo · Vinted</td><td class="dt">10/09/2026</td><td class="n">99,00 €</td></tr>
+<tr><td class="art">HAVAIANAS Slim 35/36, 1 paire</td><td class="qui">amaliagogoi · Vinted</td><td class="dt">10/09/2026</td><td class="n">15,00 €</td></tr>
+<tr class="annule"><td class="art">Ballerines MASSIMO DUTTI P.41 (facture 2026-002)</td><td class="qui">anavdlr · Vinted</td><td class="dt">09/11/2026</td><td class="n">50,00 €</td></tr>
+<tr class="annule"><td class="art">Remboursement des ballerines, retour (avoir 2026-003)</td><td class="qui">anavdlr · PayPal</td><td class="dt">19/11/2026</td><td class="n">−50,00 €</td></tr>
+<tr class="attente"><td class="art">Combinaison de pluie BMW Overall ProRain XL</td><td class="qui">Acheteur à préciser</td><td class="dt">—</td><td class="n">135,00 €</td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="3">Total des ventes, BMW comprise</td><td class="n">722,00 €</td></tr></tfoot>
+  </table>
+
+  <div class="compte">
+    <div><span>Ventes du 3ᵉ trimestre (déclarées)</span><span class="m">587,00 €</span></div>
+    <div><span>Ballerines vendues puis remboursées</span><span class="m">0,00 €</span></div>
+    <div><span>Combinaison BMW (en attente)</span><span class="m">135,00 €</span></div>
+    <div class="fort"><span>Chiffre d'affaires des ventes</span><span class="m">722,00 €</span></div>
+    <div class="neg"><span>URSSAF 12,4 % (72,79 € au 3ᵉ trim. + 16,74 € sur la BMW)</span><span class="m">−89,53 €</span></div>
+    <div class="fort"><span>Reste après URSSAF</span><span class="m">632,47 €</span></div>
+  </div>
+</section>
+
+<section class="bloc">
+  <h2>Toutes les activités</h2>
+  <p class="chapeau">La micro-entreprise a trois activités : achat-revente, livraisons
+  Uber et convoyage automobile. Toutes vont au même livre des recettes.</p>
+  <table>
+    <thead><tr><th>Période</th><th>Activité</th><th class="n">CA</th><th class="n">URSSAF</th><th class="n">Reste</th></tr></thead>
+    <tbody>
+<tr><td class="art">3ᵉ trimestre 2026 (déclaré et payé)</td><td class="qui">Ventes 587 € + Uber 40 €</td><td class="n">627,00 €</td><td class="n u">−81,00 €</td><td class="n">546,00 €</td></tr>
+<tr><td class="art">4ᵉ trimestre 2026</td><td class="qui">Convoyage : Hiflow 463 € + Pop Valet 60 €</td><td class="n">523,00 €</td><td class="n u">−111,40 €</td><td class="n">411,60 €</td></tr>
+<tr><td class="art">4ᵉ trimestre 2026</td><td class="qui">Ventes : ballerines annulées</td><td class="n">0,00 €</td><td class="n u">0,00 €</td><td class="n">0,00 €</td></tr>
+<tr class="attente"><td class="art">Combinaison BMW</td><td class="qui">Ventes</td><td class="n">135,00 €</td><td class="n u">−16,74 €</td><td class="n">118,26 €</td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="2">Total</td><td class="n">1 285,00 €</td><td class="n">−209,14 €</td><td class="n">1 075,86 €</td></tr></tfoot>
+  </table>
+  <p class="note">URSSAF du 3ᵉ trimestre : montant réellement payé (81 €). Convoyage :
+  21,3 % (taux à confirmer sur autoentrepreneur.urssaf.fr).</p>
+</section>
+
+<section class="bloc">
+  <h2>Le détail du convoyage (4ᵉ trimestre)</h2>
+  <table>
+    <thead><tr><th>Plateforme</th><th>Facture</th><th>Encaissé le</th><th class="n">Prestations</th><th class="n">Frais remboursés, hors CA</th></tr></thead>
+    <tbody>
+<tr><td class="art">Hiflow (FREECARS SAS)</td><td class="qui">HIFNACIZR2026-S-3147</td><td class="dt">23/10/2026</td><td class="n">67,00 €</td><td class="n">94,80 €</td></tr>
+<tr><td class="art">Hiflow (FREECARS SAS)</td><td class="qui">HIFNACIZR2026-S-3148</td><td class="dt">05/11/2026</td><td class="n">162,00 €</td><td class="n">283,00 €</td></tr>
+<tr><td class="art">Hiflow (FREECARS SAS)</td><td class="qui">HIFNACIZR2026-S-3149</td><td class="dt">19/11/2026</td><td class="n">161,00 €</td><td class="n">353,00 €</td></tr>
+<tr><td class="art">Pop Valet</td><td class="qui">Vc1c48b40-261100001</td><td class="dt">24/11/2026</td><td class="n">60,00 €</td><td class="n">—</td></tr>
+<tr><td class="art">Hiflow (FREECARS SAS)</td><td class="qui">HIFNACIZR2026-S-3150</td><td class="dt">04/12/2026</td><td class="n">73,00 €</td><td class="n">64,00 €</td></tr>
+    </tbody>
+    <tfoot><tr><td colspan="3">Total</td><td class="n">523,00 €</td><td class="n">794,80 €</td></tr></tfoot>
+  </table>
+  <p class="note">Seules les prestations sont du chiffre d'affaires. Les frais remboursés
+  (carburant, péages, transport) ne comptent pas et ne paient pas d'URSSAF.</p>
+</section>
+
+<section class="bloc">
+  <h2>Ce que les ventes rapportent vraiment</h2>
+  <p class="chapeau">Après le coût d'achat (prix facturé et livraison) et l'URSSAF.</p>
+  <div class="compte">
+    <div><span>Marge nette des ventes du 3ᵉ trimestre</span><span class="m">+68,90 €</span></div>
+    <div><span>Marge nette de la combinaison BMW (135 − 70,94 − 16,74)</span><span class="m">+47,32 €</span></div>
+    <div class="fort"><span>Marge nette des ventes</span><span class="m">+116,22 €</span></div>
+  </div>
+  <p class="note">Les ballerines Massimo Dutti sont revenues en stock : 0 € de marge pour l'instant.</p>
+</section>
+
+<section class="bloc">
+  <h2>À retenir</h2>
+  <ul class="points">
+    <li><strong>Déclaration du 4ᵉ trimestre, en janvier 2027 :</strong> environ 128,14 € d'URSSAF
+      (111,40 € sur le convoyage + 16,74 € sur la BMW), si la combinaison est payée avant le 31/12/2026.</li>
+    <li><strong>Combinaison BMW :</strong> les 135 € s'inscrivent au livre des recettes le jour où ils arrivent.</li>
+    <li><strong>Uber :</strong> aucun virement au 4ᵉ trimestre. Depuis octobre, Uber prélève l'URSSAF directement.</li>
+  </ul>
+</section>
+
+<p class="pied">Source : livre des recettes (<em>maison-nsaia-registres.xlsx</em>) et suivi comptable, au 11/12/2026.
+Taux URSSAF utilisés : 12,4 % pour l'achat-revente, 21,3 % pour les prestations et le convoyage (à confirmer).</p>
+</body>
+</html>
